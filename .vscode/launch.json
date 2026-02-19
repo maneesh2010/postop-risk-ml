@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Run main pipeline",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--data-dir",
+        "data",
+        "--output-dir",
+        "artifacts"
+      ]
+    },
+    {
+      "name": "Python: Run Streamlit app",
+      "type": "python",
+      "request": "launch",
+      "module": "streamlit",
+      "console": "integratedTerminal",
+      "args": [
+        "run",
+        "${workspaceFolder}/app.py"
+      ]
+    }
+  ]
+}
